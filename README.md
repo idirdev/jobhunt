@@ -96,3 +96,25 @@ npm start
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Français
+
+Plateforme moderne d'offres d'emploi construite avec Next.js, TypeScript et Tailwind CSS. Parcourez des offres tech sélectionnées, filtrez par critères multiples et trouvez votre prochaine opportunité de carrière.
+
+### Fonctionnalités
+
+- **Offres d'emploi** — Plus de 17 offres tech sélectionnées (Stripe, Vercel, Datadog, Figma et plus)
+- **Filtrage avancé** — Filtrez par type de poste, niveau d'expérience, mode de travail et salaire
+- **Recherche en temps réel** — Recherche instantanée sur les titres, entreprises, descriptions et tags
+- **Vue grille/liste** — Alternez entre les mises en page grille et liste
+- **Pages de détail** — Détails complets avec exigences, avantages et offres similaires
+- **Design responsive** — Entièrement responsive avec menu hamburger mobile
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
